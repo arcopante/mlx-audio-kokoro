@@ -5,7 +5,7 @@ from mlx_audio.tts.utils import load_model
 
 def main():
     if len(sys.argv) < 2:
-        print("Uso: python tts_from_text.py \"Tu texto aquí\" [voz] [lang_code]")
+        print("Uso: python tts_from_text_console.py \"Tu texto aquí\" [voz] [lang_code]")
         sys.exit(1)
 
     text   = sys.argv[1]
